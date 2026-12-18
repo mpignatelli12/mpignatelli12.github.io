@@ -201,6 +201,10 @@ body{ background:var(--page-bg); color:var(--page-text); transition:background .
 [data-theme="dark"] .fact-stack .fact-pill{ background:var(--pill-bg); color:var(--pill-text); }
 [data-theme="dark"] .form-control{ background:var(--surface); color:var(--page-text); border-color:var(--surface-border); }
 [data-theme="dark"] .form-control::placeholder{ color:var(--muted-text); }
+/* Contact icons are black PNGs: flip them to white. LinkedIn keeps its blue, with white behind the cut-out "in". */
+[data-theme="dark"] .social-links .icon-github,
+[data-theme="dark"] .social-links .icon-resume{ filter:invert(1); }
+[data-theme="dark"] .social-links .icon-linkedin{ background:radial-gradient(circle closest-side,#fff 90%,transparent 91%); }
 [data-theme="dark"] .btn-outline-dark{ color:var(--page-text); border-color:var(--muted-text); }
 [data-theme="dark"] .btn-outline-dark:hover{ background:var(--page-text); color:var(--page-bg); }
 [data-theme="dark"] .btn-outline-secondary{ color:var(--muted-text); border-color:var(--surface-border); }

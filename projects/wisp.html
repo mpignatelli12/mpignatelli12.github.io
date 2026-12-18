@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="canonical" href="https://michaelpignatelli.com/projects/wisp.html" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wisp: a gesture-controlled lighting drone | Michael Pignatelli</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="icon" href="../assets/icons/favicon.ico" />
+    <meta name="description" content="Senior design project: an autonomous UAV that gives workers hands-free task lighting, controlled with hand gestures." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wisp: a gesture-controlled lighting drone | Michael Pignatelli" />
+    <meta property="og:description" content="Senior design project: an autonomous UAV that gives workers hands-free task lighting, controlled with hand gestures." />
+    <meta property="og:url" content="https://michaelpignatelli.com/projects/wisp.html" />
+    <meta property="og:image" content="https://michaelpignatelli.com/assets/og-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+        // Apply saved or system theme before first paint
+        (function(){var t;try{t=localStorage.getItem('theme');}catch(e){}
+        if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+        document.documentElement.setAttribute('data-theme',t);})();
+    </script>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand brand-name" href="../index.html">Michael Pignatelli</a>
+        <button class="theme-toggle ms-auto ms-lg-2 order-lg-3" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span class="icon-moon" aria-hidden="true">&#9790;</span><span class="icon-sun" aria-hidden="true">&#9728;</span>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="../projects.html">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <article class="project-page">
+        <a class="back-link" href="../projects.html">&larr; All projects</a>
+        <div class="eyebrow">Senior Design · In progress</div>
+        <h1>Wisp: a gesture-controlled lighting drone</h1>
+        <p class="lede">An autonomous UAV that gives workers hands-free task lighting in dark, cramped spaces, controlled with a few hand gestures.</p>
+        <div class="meta-row">
+            <span class="badge badge-skill">Python</span>
+            <span class="badge badge-skill">Computer Vision</span>
+            <span class="badge badge-skill">ResNet-18</span>
+            <span class="badge badge-skill">DJI Tello</span>
+            <span class="badge badge-skill">Simulation</span>
+            <span class="badge badge-skill">LLM Control</span>
+        </div>
+        <p class="text-muted small">CIS 4000/4010 Senior Design, University of Pennsylvania · Team of 5 (co-lead) ·
+            Advised by Prof. Antonio Loquercio · Fall 2026 to Spring 2027</p>
+
+        <h2>The problem</h2>
+        <p>Work in crawlspaces, machine interiors, and job sites often happens where the light is wrong. Headlamps move with
+            your head, and work lights have to be set down and repositioned by hand, which is hard when both hands are busy and
+            the best angle is above or behind you.</p>
+
+        <h2>What we built this semester</h2>
+        <ul>
+            <li><strong>Drone control and video streaming</strong> from a DJI Tello to a laptop.</li>
+            <li><strong>A custom flight simulator</strong> that speaks the same protocol as the real drone, so we can test control code without flying.</li>
+            <li><strong>Live gesture recognition</strong>: a ResNet-18 classifier for 10 hand gestures runs on the drone's camera feed,
+                evaluated with per-class confusion matrices and on real footage.</li>
+            <li><strong>End-to-end latency measurement</strong> of the whole loop, not just model inference time.</li>
+        </ul>
+
+        <figure>
+            <video src="../assets/projects/wisp/wisp-sim.mp4" poster="../assets/projects/wisp/wisp-sim-poster.jpg"
+                   autoplay muted loop playsinline preload="metadata" aria-label="Simulated drone taking off and flying in our simulator"></video>
+            <figcaption>Our simulator running the same takeoff and movement commands the real drone accepts.</figcaption>
+        </figure>
+
+        <h2>Where it's going</h2>
+        <p>After our advisor meeting, we're adding an LLM pilot, building on Prof. Loquercio's lab's work using
+            <a href="https://jirl-upenn.github.io/blog/astra-as-a-drone-pilot.html" target="_blank" rel="noopener">GPT-6 Astra as a drone pilot</a>.
+            The recognized gesture and the camera feed go to the model, which outputs velocity and yaw commands. Responses take 5 to 6 seconds,
+            so we're designing around multi-second commands backed by short-term safety rules. The spring goal: a worker gestures, and
+            Wisp flies to light the work area on the real drone, with an LED payload mounted.</p>
+
+        <h2>My role</h2>
+        <p>I co-lead the team and handle much of the project management: planning, the project journal, and running our TA and advisor meetings.
+            On the technical side, the five of us have worked across the whole stack together, and I've contributed to the drone and simulation work.</p>
+
+        <p class="text-muted small mt-4">Team: Patrick Dugan, Griffin Forminard, Caleb Palappillil, Michael Pignatelli, Vincent Zhang.</p>
+
+    </article>
+</main>
+
+<footer class="footer bg-dark text-white">
+    <div class="container text-center">
+        <p>&copy; 2026 Michael Pignatelli. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>

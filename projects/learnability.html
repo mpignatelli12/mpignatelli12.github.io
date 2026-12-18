@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="canonical" href="https://michaelpignatelli.com/projects/learnability.html" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Naming versus speaking: learnability in the limit | Michael Pignatelli</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="icon" href="../assets/icons/favicon.ico" />
+    <meta name="description" content="CIS 6250 project comparing identification and generation in the limit, and what they say about the poverty of the stimulus." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Naming versus speaking: learnability in the limit | Michael Pignatelli" />
+    <meta property="og:description" content="CIS 6250 project comparing identification and generation in the limit, and what they say about the poverty of the stimulus." />
+    <meta property="og:url" content="https://michaelpignatelli.com/projects/learnability.html" />
+    <meta property="og:image" content="https://michaelpignatelli.com/assets/og-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+        // Apply saved or system theme before first paint
+        (function(){var t;try{t=localStorage.getItem('theme');}catch(e){}
+        if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+        document.documentElement.setAttribute('data-theme',t);})();
+    </script>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand brand-name" href="../index.html">Michael Pignatelli</a>
+        <button class="theme-toggle ms-auto ms-lg-2 order-lg-3" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span class="icon-moon" aria-hidden="true">&#9790;</span><span class="icon-sun" aria-hidden="true">&#9728;</span>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="../projects.html">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <article class="project-page">
+        <a class="back-link" href="../projects.html">&larr; All projects</a>
+        <div class="eyebrow">Learning Theory · CIS 6250 · Fall 2026</div>
+        <h1>Naming versus speaking: what learnability in the limit says about the poverty of the stimulus</h1>
+        <p class="lede">Gold's 1967 theorem is often cited as formal support for innate language biases. Does that support survive if you change what "learning a language" means?</p>
+        <div class="meta-row">
+            <span class="badge badge-skill">Learning Theory</span>
+            <span class="badge badge-skill">Computational Linguistics</span>
+            <span class="badge badge-skill">Python</span>
+            <span class="badge badge-skill">Simulation</span>
+        </div>
+        <p class="text-muted small">Solo project · University of Pennsylvania ·
+            <a href="../assets/works/learnability_in_the_limit_cis6250.pdf" target="_blank">Read the paper (PDF)</a></p>
+
+        <h2>The question</h2>
+        <p>Gold showed that from positive examples alone, a learner can't reliably <em>identify</em> even simple classes of languages.
+            Kleinberg and Mullainathan (2024) kept the same data but changed the goal: the learner only has to keep <em>producing</em>
+            new valid sentences. With that goal, the impossibility disappears. I compared the two along three axes (what counts as success,
+            how the data arrives, and what the learner can compute) and ran four small simulations to make each one concrete.</p>
+
+        <figure>
+            <img src="../assets/projects/learnability-e4.png" alt="Two plots. Left: examples needed to identify the hierarchical rule fall roughly as 1 over p. Right: a generator's breadth rises toward 1 as p grows, while an overgeneralizing learner keeps hallucinating about 35% at every p." />
+            <figcaption>A toy version of the classic auxiliary-inversion example. Left: identifying the right rule takes on the order of 1/p examples,
+                where p is how often the rare, disambiguating sentences appear. Right: a generator stays fluent even at p = 0, but only covers the full language as p grows.</figcaption>
+        </figure>
+
+        <h2>Findings</h2>
+        <ul>
+            <li>The impossibility belongs to the identification criterion. Plain generation avoids it for every countable collection of languages.</li>
+            <li>Asking the generator for <em>breadth</em> (not just safe, narrow output) brings the difficulty back.</li>
+            <li>In the toy auxiliary-inversion case, a generator stayed valid with no disambiguating evidence at all, but producing complex
+                questions correctly took on the order of 1/p examples or a built-in bias toward the hierarchical rule.</li>
+            <li>So some bias is unavoidable, but nothing here says it has to be language-specific. What's left is an empirical question: how rare is that evidence in what children actually hear?</li>
+        </ul>
+        <p class="text-muted small">The paper includes a statement on how I used AI tools for this project.</p>
+
+    </article>
+</main>
+
+<footer class="footer bg-dark text-white">
+    <div class="container text-center">
+        <p>&copy; 2026 Michael Pignatelli. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>

@@ -9,6 +9,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="icon" href="assets/icons/favicon.ico" />
+    <meta name="description" content="Penn BSE/MSE (CIS, AI concentration) student building applied AI systems, from models and LLM integrations to the products people use them in." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Michael Pignatelli" />
+    <meta property="og:description" content="Penn BSE/MSE (CIS, AI concentration) student building applied AI systems, from models and LLM integrations to the products people use them in." />
+    <meta property="og:url" content="https://michaelpignatelli.com/" />
+    <meta property="og:image" content="https://michaelpignatelli.com/assets/og-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+        // Apply saved or system theme before first paint
+        (function(){var t;try{t=localStorage.getItem('theme');}catch(e){}
+        if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+        document.documentElement.setAttribute('data-theme',t);})();
+    </script>
 </head>
 
 <body>
@@ -17,6 +30,9 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
         <a class="navbar-brand brand-name" href="index.html">Michael Pignatelli</a>
+        <button class="theme-toggle ms-auto ms-lg-2 order-lg-3" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span class="icon-moon" aria-hidden="true">&#9790;</span><span class="icon-sun" aria-hidden="true">&#9728;</span>
+        </button>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
                 aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -38,13 +54,41 @@
         <div class="hero-content">
             <h1 class="display-4">Hi, I'm Michael Pignatelli</h1>
             <p class="lead">
-                I build reliable software across the stack—distributed services, production APIs, and applied ML where it adds real value.
+                I build applied AI systems end to end, from models and LLM integrations to the products people actually use them in.
             </p>
             <div class="mt-2 d-flex gap-2 justify-content-center">
                 <a href="projects.html" class="btn btn-accent">Explore Projects</a>
                 <a href="assets/resume.pdf" class="btn btn-accent">Download Resume</a>
             </div>
         </div>
+    </section>
+
+    <section class="now-section" aria-labelledby="now-heading">
+        <h2 id="now-heading">Now <span class="now-meta">· Winter 2026</span></h2>
+        <ul class="now-list">
+            <li>
+                <span class="now-tag">Building</span>
+                <div>
+                    <a href="projects/wisp.html"><strong>Wisp</strong></a>, a gesture-controlled lighting drone for my senior design team, advised by Prof. Antonio Loquercio.
+                    Next up: an LLM pilot that turns gestures and the drone's camera feed into flight commands.
+                </div>
+            </li>
+            <li>
+                <span class="now-tag">Research</span>
+                <div>
+                    Just wrapped two projects: <a href="projects/semantic-change.html">forecasting how word meanings drift</a> (NLP)
+                    and <a href="projects/learnability.html">what learnability theory says about language acquisition</a> (learning theory).
+                </div>
+            </li>
+            <li>
+                <span class="now-tag">Teaching</span>
+                <div>Head TA for CIS 1100, Penn's largest intro CS course, leading a staff of 40+ TAs.</div>
+            </li>
+            <li>
+                <span class="now-tag">Graduating</span>
+                <div>BSE in Computer Science, May 2027 · MSE in CIS (AI concentration), August 2027.</div>
+            </li>
+        </ul>
     </section>
 </main>
 
@@ -92,6 +136,7 @@
     ScrollReveal().reveal('.hero-content h1', { delay: 200, distance: '20px', origin: 'bottom' });
     ScrollReveal().reveal('.hero-content p', { delay: 400, distance: '20px', origin: 'bottom' });
     ScrollReveal().reveal('.btn-accent', { delay: 600, distance: '20px', origin: 'bottom' });
+    ScrollReveal().reveal('.now-list li', { delay: 150, distance: '16px', origin: 'bottom', interval: 80 });
 
     const cursor = document.getElementById("cursor");
     document.addEventListener("mousemove", (e) => {
@@ -110,5 +155,6 @@
         heroContent.style.transform = `translateY(${translateY}px)`;
     });
 </script>
+<script src="js/site.js"></script>
 </body>
 </html>

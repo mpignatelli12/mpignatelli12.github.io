@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Adds (or updates) a <link rel="canonical" href="..."> tag in every top-level
-HTML page, pointing at the matching URL on michaelpignatelli.com.
+HTML page and every page under projects/, pointing at the matching URL on
+michaelpignatelli.com.
 
 Run from the repo root. Safe to re-run — it replaces an existing canonical
 tag rather than duplicating it, so it's fine to run on every CI build.
@@ -18,10 +19,10 @@ CANONICAL_RE = re.compile(
 
 
 def canonical_url(html_path: Path) -> str:
-    name = html_path.name
-    if name == "index.html":
+    rel = html_path.relative_to(ROOT).as_posix()
+    if rel == "index.html":
         return f"{DOMAIN}/"
-    return f"{DOMAIN}/{name}"
+    return f"{DOMAIN}/{rel}"
 
 
 def process(html_path: Path) -> bool:
@@ -51,7 +52,7 @@ def process(html_path: Path) -> bool:
 
 
 def main():
-    html_files = sorted(ROOT.glob("*.html"))
+    html_files = sorted(ROOT.glob("*.html")) + sorted(ROOT.glob("projects/*.html"))
     if not html_files:
         print("No .html files found at repo root.")
         return

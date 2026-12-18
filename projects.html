@@ -9,6 +9,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="icon" href="assets/icons/favicon.ico" />
+    <meta name="description" content="Projects and research by Michael Pignatelli: a gesture-controlled lighting drone, NLP and learning-theory research, internships at Bentley Systems and Ava Labs, and more." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projects | Michael Pignatelli" />
+    <meta property="og:description" content="Projects and research by Michael Pignatelli: a gesture-controlled lighting drone, NLP and learning-theory research, internships at Bentley Systems and Ava Labs, and more." />
+    <meta property="og:url" content="https://michaelpignatelli.com/projects.html" />
+    <meta property="og:image" content="https://michaelpignatelli.com/assets/og-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+        // Apply saved or system theme before first paint
+        (function(){var t;try{t=localStorage.getItem('theme');}catch(e){}
+        if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+        document.documentElement.setAttribute('data-theme',t);})();
+    </script>
     <style></style>
 </head>
 
@@ -16,6 +29,9 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
         <a class="navbar-brand brand-name" href="index.html">Michael Pignatelli</a>
+        <button class="theme-toggle ms-auto ms-lg-2 order-lg-3" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span class="icon-moon" aria-hidden="true">&#9790;</span><span class="icon-sun" aria-hidden="true">&#9728;</span>
+        </button>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
                 aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -48,8 +64,33 @@
             <!-- Featured -->
             <div class="my-5 project-section" data-section="featured">
                 <h2 class="mb-2 text-center">Featured Work</h2>
-                <p class="text-center text-muted small mb-4">Last updated: Aug 2026</p>
+                <p class="text-center text-muted small mb-4">Last updated: Dec 2026</p>
                 <div class="row gy-4 justify-content-center">
+                    <div class="col-lg-8 col-md-10">
+                        <div class="card h-100 shadow-sm featured-card" data-tags="ml">
+                            <div class="card-body">
+                                <h5 class="card-title">Wisp: Gesture-Controlled Lighting Drone <span class="wip-badge">In progress</span></h5>
+                                <p class="text-muted small mb-1">
+                                    <strong>Context:</strong> CIS 4000 Senior Design &nbsp;•&nbsp;
+                                    <strong>Team:</strong> 5 (co-lead) &nbsp;•&nbsp;
+                                    <strong>Advisor:</strong> Prof. Antonio Loquercio
+                                </p>
+                                <p class="card-text">
+                                    An autonomous UAV that gives workers hands-free task lighting in tight, dark spaces. A ResNet-18 classifier
+                                    reads hand gestures live from the drone's camera; next semester an LLM pilot turns those gestures and the
+                                    camera feed into flight commands.
+                                </p>
+                                <p class="mb-2">
+                                    <span class="badge badge-skill me-1">Python</span>
+                                    <span class="badge badge-skill me-1">ResNet-18</span>
+                                    <span class="badge badge-skill me-1">Computer Vision</span>
+                                    <span class="badge badge-skill me-1">DJI Tello</span>
+                                    <span class="badge badge-skill">LLM Control</span>
+                                </p>
+                                <a href="projects/wisp.html" class="btn btn-accent">Read more</a>
+                            </div>
+                        </div>
+                    </div>
                     <div class="col-lg-8 col-md-10">
                         <div class="card h-100 shadow-sm featured-card" data-tags="systems">
                             <div class="card-body">
@@ -234,6 +275,35 @@
                 <h2 class="mb-4 text-center">Research</h2>
                 <div class="row gy-4 justify-content-center">
                     <div class="col-md-6 col-lg-5">
+                        <div class="card h-100 shadow-sm project-card" data-tags="research ml">
+                            <div class="card-body">
+                                <h5 class="card-title">Forecasting Word Embeddings Through Time</h5>
+                                <p class="text-muted small mb-1">NLP • Ridge Regression • LSTM • CIS 5300 (Fall 2026)</p>
+                                <p class="card-text">
+                                    Can a word's past embeddings predict its next decade? Across 12,599 words (1800–1990), smoothing plus a
+                                    ridge correction with semantic neighbors beat a published LSTM baseline and improved predictions for 91% of words.
+                                </p>
+                                <div class="btn-row"><a href="projects/semantic-change.html" class="btn btn-accent">Read more</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-5">
+                        <div class="card h-100 shadow-sm project-card" data-tags="research ml">
+                            <div class="card-body">
+                                <h5 class="card-title">Naming versus Speaking: Learnability in the Limit</h5>
+                                <p class="text-muted small mb-1">Learning Theory • Computational Linguistics • CIS 6250 (Fall 2026)</p>
+                                <p class="card-text">
+                                    Compares Gold's identification with Kleinberg–Mullainathan generation in the limit, with four simulations
+                                    including a toy poverty-of-the-stimulus case.
+                                </p>
+                                <div class="btn-row">
+                                    <a href="projects/learnability.html" class="btn btn-accent">Read more</a>
+                                    <a href="assets/works/learnability_in_the_limit_cis6250.pdf" target="_blank" class="btn btn-outline-dark">Paper (PDF)</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-5">
                         <div class="card h-100 shadow-sm project-card" data-tags="research">
                             <div class="card-body">
                                 <h5 class="card-title">Competing in the Global Semiconductor Industry</h5>
@@ -345,5 +415,6 @@
     applyFilter('all');
     buttons.forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.filter)));
 </script>
+<script src="js/site.js"></script>
 </body>
 </html>

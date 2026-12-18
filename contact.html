@@ -9,12 +9,28 @@
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="icon" href="assets/icons/favicon.ico" />
+    <meta name="description" content="Get in touch with Michael Pignatelli." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact | Michael Pignatelli" />
+    <meta property="og:description" content="Get in touch with Michael Pignatelli." />
+    <meta property="og:url" content="https://michaelpignatelli.com/contact.html" />
+    <meta property="og:image" content="https://michaelpignatelli.com/assets/og-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+        // Apply saved or system theme before first paint
+        (function(){var t;try{t=localStorage.getItem('theme');}catch(e){}
+        if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+        document.documentElement.setAttribute('data-theme',t);})();
+    </script>
 </head>
 
 <body>
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
         <a class="navbar-brand brand-name" href="index.html">Michael Pignatelli</a>
+        <button class="theme-toggle ms-auto ms-lg-2 order-lg-3" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span class="icon-moon" aria-hidden="true">&#9790;</span><span class="icon-sun" aria-hidden="true">&#9728;</span>
+        </button>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
                 aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -36,7 +52,7 @@
             <h2 class="mb-4">Contact Me</h2>
 
             <p class="text-muted">
-                Actively seeking <strong>SWE/Product-centered new-grad opportunities</strong> (ML/AI systems, UI/UX, infrastructure).
+                Actively seeking <strong>new-grad SWE and forward-deployed engineering roles</strong> (applied AI/ML, product, infrastructure).
             </p>
 
             <div class="card contact-card mx-auto shadow-sm" style="max-width: 500px;">
@@ -86,5 +102,6 @@
     ScrollReveal().reveal('.btn-accent', { delay: 400, distance: '10px', origin: 'bottom' });
     ScrollReveal().reveal('#contactForm', { delay: 600, distance: '10px', origin: 'bottom' });
 </script>
+<script src="js/site.js"></script>
 </body>
 </html>

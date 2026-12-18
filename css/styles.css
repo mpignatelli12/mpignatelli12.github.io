@@ -94,13 +94,16 @@ main{ padding-bottom:80px; }  /* prevents content underlap */
 .footer p{ margin:0; text-align:center; color:#fff; }
 
 /* ================================
-   Credits link
+   Site Info link (footer) and window, built in js/site.js
 ===================================*/
-.credits-link{
-    position:absolute; right:10px; bottom:5px; font-size:.7rem; color:#888; text-decoration:none;
-    opacity:.5; transition:opacity .3s ease;
+.site-info-link{
+    position:absolute; right:1rem; top:50%; transform:translateY(-50%);
+    background:none; border:0; padding:.25rem .5rem; font-size:.875rem; color:#ced4da;
+    transition:color .3s ease;
 }
-.credits-link:hover{ opacity:1; color:var(--accent-cyan); }
+.site-info-link:hover,.site-info-link:focus-visible{ color:var(--accent-cyan); text-decoration:underline; }
+.info-section + .info-section{ margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid var(--surface-border); }
+.info-section h3{ font-size:1.1rem; margin-bottom:.75rem; }
 
 /* ================================
    Custom Cursor
@@ -202,25 +205,12 @@ body{ background:var(--page-bg); color:var(--page-text); transition:background .
 [data-theme="dark"] .btn-outline-dark:hover{ background:var(--page-text); color:var(--page-bg); }
 [data-theme="dark"] .btn-outline-secondary{ color:var(--muted-text); border-color:var(--surface-border); }
 [data-theme="dark"] .btn-close{ filter:invert(1); }
-[data-theme="dark"] a:not(.btn):not(.nav-link):not(.navbar-brand):not(.credits-link){ color:var(--accent-cyan); }
-
-/* Theme toggle button in the navbar */
-.theme-toggle{
-    background:none; border:1px solid rgba(255,255,255,.25); color:#fff;
-    border-radius:999px; width:34px; height:34px; line-height:1;
-    display:inline-flex; align-items:center; justify-content:center;
-    margin-left:.75rem; transition:border-color .2s ease, color .2s ease;
-}
-.theme-toggle:hover,.theme-toggle:focus-visible{ border-color:var(--accent-cyan); color:var(--accent-cyan); outline:none; }
-.theme-toggle .icon-sun{ display:none; }
-[data-theme="dark"] .theme-toggle .icon-sun{ display:inline; }
-[data-theme="dark"] .theme-toggle .icon-moon{ display:none; }
+[data-theme="dark"] .modal-header{ border-color:var(--surface-border); }
+[data-theme="dark"] a:not(.btn):not(.nav-link):not(.navbar-brand){ color:var(--accent-cyan); }
 
 /* ================================
-   Home: "Now" section
+   "Now" list (Site Info window)
 ===================================*/
-.now-section{ max-width:760px; margin:0 auto; padding:2.5rem 1rem 1rem; }
-.now-section h2{ font-size:1.4rem; margin-bottom:1rem; }
 .now-list{ list-style:none; padding:0; margin:0; }
 .now-list li{
     display:flex; gap:.9rem; align-items:flex-start;
@@ -269,8 +259,9 @@ body{ background:var(--page-bg); color:var(--page-text); transition:background .
 @media (hover:none), (pointer:coarse){ #cursor{ display:none; } }
 /* On phones the fixed footer eats screen space, so let it scroll with the page */
 @media (max-width:576px){
+    body{ display:flex; flex-direction:column; min-height:100vh; }
     .footer{ position:relative; }
-    main{ padding-bottom:0; }
-    .now-tag{ min-width:64px; }
+    main{ flex:1 0 auto; padding-bottom:0; }
+    .site-info-link{ position:static; transform:none; }
     .project-page h1{ font-size:1.6rem; }
 }

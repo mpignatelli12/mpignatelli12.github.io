@@ -30,9 +30,6 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
         <a class="navbar-brand brand-name" href="index.html">Michael Pignatelli</a>
-        <button class="theme-toggle ms-auto ms-lg-2 order-lg-3" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <span class="icon-moon" aria-hidden="true">&#9790;</span><span class="icon-sun" aria-hidden="true">&#9728;</span>
-        </button>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
                 aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -62,62 +59,13 @@
             </div>
         </div>
     </section>
-
-    <section class="now-section" aria-labelledby="now-heading">
-        <h2 id="now-heading">Now <span class="now-meta">· Winter 2026</span></h2>
-        <ul class="now-list">
-            <li>
-                <span class="now-tag">Building</span>
-                <div>
-                    <a href="projects/wisp.html"><strong>Wisp</strong></a>, a gesture-controlled lighting drone for my senior design team, advised by Prof. Antonio Loquercio.
-                    Next up: an LLM pilot that turns gestures and the drone's camera feed into flight commands.
-                </div>
-            </li>
-            <li>
-                <span class="now-tag">Research</span>
-                <div>
-                    Just wrapped two projects: <a href="projects/semantic-change.html">forecasting how word meanings drift</a> (NLP)
-                    and <a href="projects/learnability.html">what learnability theory says about language acquisition</a> (learning theory).
-                </div>
-            </li>
-            <li>
-                <span class="now-tag">Teaching</span>
-                <div>Head TA for CIS 1100, Penn's largest intro CS course, leading a staff of 40+ TAs.</div>
-            </li>
-            <li>
-                <span class="now-tag">Graduating</span>
-                <div>BSE in Computer Science, May 2027 · MSE in CIS (AI concentration), August 2027.</div>
-            </li>
-        </ul>
-    </section>
 </main>
 
 <footer class="footer bg-dark text-white">
     <div class="container text-center">
         <p>&copy; 2026 Michael Pignatelli. All Rights Reserved.</p>
-        <a href="#" data-bs-toggle="modal" data-bs-target="#creditsModal" class="credits-link">Credits</a>
     </div>
 </footer>
-
-<div class="modal fade" id="creditsModal" tabindex="-1" aria-labelledby="creditsModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title" id="creditsModalLabel">Asset Credits</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                <ul>
-                    <li>LinkedIn icon: <a href="https://www.pngfind.com/mpng/TbwhJT_linkedin-icon-vector-png-linkedin-circle-logo-transparent/" target="_blank">pngfind.com</a></li>
-                    <li>GitHub icon: <a href="https://www.shareicon.net/github-852448" target="_blank">shareicon.net</a></li>
-                    <li>Resume icon: <a href="https://icon-library.com/icon/resume-icon-png-24.html" target="_blank">icon-library.com</a></li>
-                    <li>Makes use of the Particles.js library for effects.</li>
-                    <li>Style loosely inspired by the Spring 2025 version of the <a href="https://www.cis.upenn.edu/~cis110/25sp/py/index.html" target="_blank">CIS 1100</a> website, of which I was a contributor.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
@@ -136,7 +84,6 @@
     ScrollReveal().reveal('.hero-content h1', { delay: 200, distance: '20px', origin: 'bottom' });
     ScrollReveal().reveal('.hero-content p', { delay: 400, distance: '20px', origin: 'bottom' });
     ScrollReveal().reveal('.btn-accent', { delay: 600, distance: '20px', origin: 'bottom' });
-    ScrollReveal().reveal('.now-list li', { delay: 150, distance: '16px', origin: 'bottom', interval: 80 });
 
     const cursor = document.getElementById("cursor");
     document.addEventListener("mousemove", (e) => {

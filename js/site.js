@@ -23,33 +23,33 @@
                         <label class="form-check-label" for="themeSwitch">Dark mode</label>
                     </div>
                 </section>
-                <section class="info-section">
-                    <h3>Now <span class="now-meta">(Winter 2026)</span></h3>
-                    <ul class="now-list">
-                        <li>
-                            <span class="now-tag">Building</span>
-                            <div>
-                                <a href="${base}projects/wisp.html"><strong>Wisp</strong></a>, a gesture-controlled lighting drone for my senior design team, advised by Prof. Antonio Loquercio.
-                                Next up: an LLM pilot that turns gestures and the drone's camera feed into flight commands.
-                            </div>
-                        </li>
-                        <li>
-                            <span class="now-tag">Research</span>
-                            <div>
-                                Just wrapped two projects: <a href="${base}projects/semantic-change.html">forecasting how word meanings drift</a> (NLP)
-                                and <a href="${base}projects/learnability.html">what learnability theory says about language acquisition</a> (learning theory).
-                            </div>
-                        </li>
-                        <li>
-                            <span class="now-tag">Teaching</span>
-                            <div>Head TA for CIS 1100, Penn's largest intro CS course, leading a staff of 40+ TAs.</div>
-                        </li>
-                        <li>
-                            <span class="now-tag">Graduating</span>
-                            <div>BSE in Computer Science, May 2027 · MSE in CIS (AI concentration), August 2027.</div>
-                        </li>
-                    </ul>
-                </section>
+                // <section class="info-section">
+                //     <h3>Now <span class="now-meta">(Winter 2026)</span></h3>
+                //     <ul class="now-list">
+                //         <li>
+                //             <span class="now-tag">Building</span>
+                //             <div>
+                //                 <a href="${base}projects/wisp.html"><strong>Wisp</strong></a>, a gesture-controlled lighting drone for my senior design team, advised by Prof. Antonio Loquercio.
+                //                 Next up: an LLM pilot that turns gestures and the drone's camera feed into flight commands.
+                //             </div>
+                //         </li>
+                //         <li>
+                //             <span class="now-tag">Research</span>
+                //             <div>
+                //                 Just wrapped two projects: <a href="${base}projects/semantic-change.html">forecasting how word meanings drift</a> (NLP)
+                //                 and <a href="${base}projects/learnability.html">what learnability theory says about language acquisition</a> (learning theory).
+                //             </div>
+                //         </li>
+                //         <li>
+                //             <span class="now-tag">Teaching</span>
+                //             <div>Head TA for CIS 1100, Penn's largest intro CS course, leading a staff of 25-40 TAs.</div>
+                //         </li>
+                //         <li>
+                //             <span class="now-tag">Graduating</span>
+                //             <div>BSE in Computer Science, May 2027 · MSE in CIS (AI concentration), August 2027.</div>
+                //         </li>
+                //     </ul>
+                // </section>
                 <section class="info-section">
                     <h3>Credits</h3>
                     <ul class="mb-0">
@@ -67,7 +67,7 @@
 
     document.body.insertAdjacentHTML('beforeend', siteInfo);
     document.querySelector('.footer .container').insertAdjacentHTML('beforeend',
-        '<button type="button" class="site-info-link" data-bs-toggle="modal" data-bs-target="#siteInfoModal">Site Info</button>');
+        '<button type="button" class="site-info-link" data-bs-toggle="modal" data-bs-target="#siteInfoModal">Info</button>');
 
     var themeSwitch = document.getElementById('themeSwitch');
     themeSwitch.checked = root.getAttribute('data-theme') === 'dark';

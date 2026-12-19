@@ -1,168 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link rel="canonical" href="https://michaelpignatelli.com/about.html" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Michael Pignatelli | About</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+        rel="stylesheet" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="icon" href="assets/icons/favicon.ico" />
-    <meta name="description" content="Background, experience, and skills of Michael Pignatelli, a combined BSE/MSE Computer Science student at the University of Pennsylvania." />
+    <meta name="description"
+        content="Background, experience, and skills of Michael Pignatelli, a combined BSE/MSE Computer Science student at the University of Pennsylvania." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="About | Michael Pignatelli" />
-    <meta property="og:description" content="Background, experience, and skills of Michael Pignatelli, a combined BSE/MSE Computer Science student at the University of Pennsylvania." />
+    <meta property="og:description"
+        content="Background, experience, and skills of Michael Pignatelli, a combined BSE/MSE Computer Science student at the University of Pennsylvania." />
     <meta property="og:url" content="https://michaelpignatelli.com/about.html" />
     <meta property="og:image" content="https://michaelpignatelli.com/assets/og-card.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script>
         // Apply saved or system theme before first paint
-        (function(){var t;try{t=localStorage.getItem('theme');}catch(e){}
-        if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
-        document.documentElement.setAttribute('data-theme',t);})();
+        (function () {
+            var t; try { t = localStorage.getItem('theme'); } catch (e) { }
+            if (!t) { t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+            document.documentElement.setAttribute('data-theme', t);
+        })();
     </script>
 </head>
 
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
-        <a class="navbar-brand brand-name" href="index.html">Michael Pignatelli</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
-                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="mainNav">
-            <ul class="navbar-nav ms-auto text-center">
-                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-            </ul>
-        </div>
-    </div>
-</nav>
-
-<main>
-    <section class="about py-5">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
-
-            <!-- Intro -->
-            <div class="row justify-content-center">
-                <div class="col-lg-9 text-center">
-                    <h2 class="mb-3">About Me</h2>
-                    <p class="lead mb-3">
-                        I’m a combined BSE/MSE student at the University of Pennsylvania studying Computer Science, with a minor in Cognitive Science.
-                        I focus on <strong>applied AI</strong>: LLM integrations, ML models that hold up outside the notebook,
-                        and the interfaces people actually use them through.
-                    </p>
-                    <p class="text-muted">
-                        Alongside my undergraduate studies, I’m completing an <strong>accelerated MSE in Computer and Information Science</strong> at Penn,
-                        with a concentration in Artificial Intelligence, through which I’ll also deepen my work in systems and applied machine learning.
-                        I enjoy tackling complex, user-facing problems and turning them into clean, dependable interfaces.
-                    </p>
-                </div>
+            <a class="navbar-brand brand-name" href="index.html">Michael Pignatelli</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
             </div>
-
-            <!-- Highlights (short narrative; no duplicate metrics from Projects) -->
-            <div class="row g-4 mt-2 justify-content-center">
-                <div class="col-md-6 col-lg-4">
-                    <div class="highlight-card h-100">
-                        <h5 class="mb-2">Bentley Systems</h5>
-                        <p class="mb-2 small text-muted">Typescript • React.js • Azure DevOps • MCP-servers</p>
-                        <p class="mb-3">
-                            Built ML-integrated infrastructure features for enterprise structural analysis software using modern AI architectures.
-                        </p>
-                        <a href="assets/resume.pdf" target="_blank" class="btn btn-accent btn-sm">Details in Resume</a>
-                    </div>
-                </div>
-
-<!--                <div class="col-md-6 col-lg-4">-->
-<!--                    <div class="highlight-card h-100">-->
-<!--                        <h5 class="mb-2">Ava Labs — Platform</h5>-->
-<!--                        <p class="mb-2 small text-muted">Go • gRPC • Protobuf • Systems</p>-->
-<!--                        <p class="mb-3">-->
-<!--                            I worked on AvalancheGo, implementing gRPC services that modernized node communication and paved the path for broader adoption.-->
-<!--                        </p>-->
-<!--                        <a href="assets/resume.pdf" target="_blank" class="btn btn-accent btn-sm">Details in Resume</a>-->
-<!--                    </div>-->
-<!--                </div>-->
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="highlight-card h-100">
-                        <h5 class="mb-2">Head TA — CIS 1100</h5>
-                        <p class="mb-2 small text-muted">Leadership • Curriculum • Tooling</p>
-                        <p class="mb-3">
-                            Helped introduce hundreds of students each semester to CS. Managed a team of 40+ TAs, co-authored exams, and led weekly staff meetings.
-                        </p>
-                        <a href="https://cis1100.com" target="_blank" class="btn btn-outline-dark btn-sm">Course Site</a>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="highlight-card h-100">
-                        <h5 class="mb-2">Research & Projects</h5>
-                        <p class="mb-2 small text-muted">Applied ML • NLP • Learning Theory</p>
-                        <p class="mb-3">
-                            Building a gesture-controlled lighting drone for senior design, forecasting how word meanings drift over two centuries,
-                            and testing what learnability theory says about language acquisition.
-                        </p>
-                        <a href="projects.html" class="btn btn-outline-dark btn-sm">See Projects</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Skills (grouped by how you want to be hired) -->
-            <div class="skills-container mt-5 text-start mx-auto" style="max-width: 900px;">
-                <div class="row g-4">
-                    <div class="col-md-6">
-                        <h5>Systems / Backend</h5>
-                        <p class="mb-2">Go, C/C++, gRPC, Protobuf, Docker, Cloudflare, FastAPI, MongoDB</p>
-                        <h5 class="mt-4">Applied ML / CV</h5>
-                        <p class="mb-2">TensorFlow, PyTorch, Keras, edge deployment, RAG, NLP, Google Gemini Vision API, OpenAI API, Anthropic API</p>
-                    </div>
-                    <div class="col-md-6">
-                        <h5>Programming Languages</h5>
-                        <p class="mb-2">Python, Java, OCaml, SQL, Swift, HTML/CSS</p>
-                        <h5 class="mt-4">Teamwork & Teaching</h5>
-                        <p class="mb-2">Managing 40+ TAs, curriculum design, large-scale instruction, higher education</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Fact Pills -->
-            <div class="mt-5 text-center">
-                <h5 class="mb-3">Beyond Code</h5>
-                <div class="d-flex flex-column align-items-center gap-2 fact-stack">
-                    <span class="fact-pill">🏛 Drawn to architecture and design — almost majored in it before choosing CS.</span>
-                    <span class="fact-pill">🚤 Licensed to pilot a boat in NY, though I’ve yet to take the helm.</span>
-                    <span class="fact-pill">🎨 Fan of Renaissance art and history; love connecting tech with cultural context.</span>
-                </div>
-            </div>
-
-            <!-- CTA -->
-            <div class="text-center mt-5">
-                <a href="assets/resume.pdf" target="_blank" class="btn btn-accent">Download Resume</a>
-                <a href="projects.html" class="btn btn-outline-dark ms-2">Explore Projects</a>
-            </div>
-
         </div>
-    </section>
-</main>
+    </nav>
 
-<footer class="footer bg-dark text-white">
-    <div class="container text-center">
-        <p>&copy; 2026 Michael Pignatelli. All Rights Reserved.</p>
-    </div>
-</footer>
+    <main>
+        <section class="about py-5">
+            <div class="container">
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://unpkg.com/scrollreveal"></script>
-<script>
-    ScrollReveal().reveal('.highlight-card', { delay: 150, distance: '20px', origin: 'bottom', interval: 80 });
-    ScrollReveal().reveal('.skills-container', { delay: 200, distance: '20px', origin: 'bottom' });
-    ScrollReveal().reveal('.fact-pill', { delay: 250, distance: '10px', origin: 'bottom', interval: 60 });
-</script>
-<script src="js/site.js"></script>
+                <!-- Intro -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-9 text-center">
+                        <h2 class="mb-3">About Me</h2>
+                        <p class="lead mb-3">
+                            I’m a combined BSE/MSE student at the University of Pennsylvania studying Computer Science,
+                            with minors in Cognitive Science and Italian Culture.
+                            I focus on <strong>applied AI</strong>: LLM integrations, ML models, and the interfaces
+                            people actually use them through.
+                        </p>
+                        <p class="text-muted">
+                            Alongside my undergraduate studies, I’m completing an <strong>accelerated MSE in Computer
+                                and Information Science</strong> at Penn,
+                            with a concentration in Artificial Intelligence, through which I’ll also deepen my work in
+                            systems and applied machine learning.
+                            I enjoy tackling complex, user-facing problems and turning them into clean, dependable
+                            interfaces.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Highlights (short narrative; no duplicate metrics from Projects) -->
+                <div class="row g-4 mt-2 justify-content-center">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="highlight-card h-100">
+                            <h5 class="mb-2">Bentley Systems</h5>
+                            <p class="mb-2 small text-muted">Typescript • React.js • Azure DevOps • MCP-servers</p>
+                            <p class="mb-3">
+                                Built ML-integrated infrastructure features for enterprise structural analysis software
+                                using modern AI architectures.
+                            </p>
+                            <a href="assets/resume.pdf" target="_blank" class="btn btn-accent btn-sm">Details in
+                                Resume</a>
+                        </div>
+                    </div>
+
+                    <!--                <div class="col-md-6 col-lg-4">-->
+                    <!--                    <div class="highlight-card h-100">-->
+                    <!--                        <h5 class="mb-2">Ava Labs — Platform</h5>-->
+                    <!--                        <p class="mb-2 small text-muted">Go • gRPC • Protobuf • Systems</p>-->
+                    <!--                        <p class="mb-3">-->
+                    <!--                            I worked on AvalancheGo, implementing gRPC services that modernized node communication and paved the path for broader adoption.-->
+                    <!--                        </p>-->
+                    <!--                        <a href="assets/resume.pdf" target="_blank" class="btn btn-accent btn-sm">Details in Resume</a>-->
+                    <!--                    </div>-->
+                    <!--                </div>-->
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="highlight-card h-100">
+                            <h5 class="mb-2">Head TA — CIS 1100</h5>
+                            <p class="mb-2 small text-muted">Leadership • Curriculum • Tooling</p>
+                            <p class="mb-3">
+                                Helped introduce hundreds of students each semester to CS. Managed a team of 40+ TAs,
+                                co-authored exams, and led weekly staff meetings.
+                            </p>
+                            <a href="https://cis1100.com" target="_blank" class="btn btn-outline-dark btn-sm">Course
+                                Site</a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="highlight-card h-100">
+                            <h5 class="mb-2">Research & Projects</h5>
+                            <p class="mb-2 small text-muted">Applied ML • NLP • Learning Theory</p>
+                            <p class="mb-3">
+                                Building a gesture-controlled lighting drone for senior design, forecasting how word
+                                meanings drift over two centuries,
+                                and testing what learnability theory says about language acquisition.
+                            </p>
+                            <a href="projects.html" class="btn btn-outline-dark btn-sm">See Projects</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills (grouped by how you want to be hired) -->
+                <div class="skills-container mt-5 text-start mx-auto" style="max-width: 900px;">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <h5>Systems / Backend</h5>
+                            <p class="mb-2">Go, C/C++, gRPC, Protobuf, Docker, Cloudflare, FastAPI, MongoDB</p>
+                            <h5 class="mt-4">Applied ML / CV</h5>
+                            <p class="mb-2">TensorFlow, PyTorch, Keras, edge deployment, RAG, NLP, Google Gemini Vision
+                                API, OpenAI API, Anthropic API</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Programming Languages</h5>
+                            <p class="mb-2">Python, Java, OCaml, SQL, Swift, HTML/CSS</p>
+                            <h5 class="mt-4">Teamwork & Teaching</h5>
+                            <p class="mb-2">Managing 40+ TAs, curriculum design, large-scale instruction, higher
+                                education</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fact Pills -->
+                <div class="mt-5 text-center">
+                    <h5 class="mb-3">Beyond Code</h5>
+                    <div class="d-flex flex-column align-items-center gap-2 fact-stack">
+                        <span class="fact-pill">🏛 Drawn to architecture and design — almost majored in it before
+                            choosing CS.</span>
+                        <span class="fact-pill">🚤 Licensed to pilot a boat in NY, though I’ve not yet taken the
+                            helm.</span>
+                        <span class="fact-pill">🎨 Fan of Renaissance art and history; love connecting tech with
+                            cultural context.</span>
+                    </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="text-center mt-5">
+                    <a href="assets/resume.pdf" target="_blank" class="btn btn-accent">Download Resume</a>
+                    <a href="projects.html" class="btn btn-outline-dark ms-2">Explore Projects</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer bg-dark text-white">
+        <div class="container text-center">
+            <p>&copy; 2026 Michael Pignatelli. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        ScrollReveal().reveal('.highlight-card', { delay: 150, distance: '20px', origin: 'bottom', interval: 80 });
+        ScrollReveal().reveal('.skills-container', { delay: 200, distance: '20px', origin: 'bottom' });
+        ScrollReveal().reveal('.fact-pill', { delay: 250, distance: '10px', origin: 'bottom', interval: 60 });
+    </script>
+    <script src="js/site.js"></script>
 </body>
+
 </html>

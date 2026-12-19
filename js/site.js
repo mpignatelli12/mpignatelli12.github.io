@@ -1,4 +1,4 @@
-// Shared behavior for every page: the "Site Info" window (Now, Appearance, Credits)
+// Shared behavior for every page: the "Info" window (Now, Appearance, Credits)
 // and the light/dark theme switch inside it.
 // The window is built here so there is one copy to edit instead of one per page.
 (function () {
@@ -12,7 +12,7 @@
     <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
         <div class="modal-content">
             <div class="modal-header">
-                <h2 class="modal-title h5" id="siteInfoLabel">Site Info</h2>
+                <h2 class="modal-title h5" id="siteInfoLabel">Credits</h2>
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
@@ -40,7 +40,7 @@
 
     document.body.insertAdjacentHTML('beforeend', siteInfo);
     document.querySelector('.footer .container').insertAdjacentHTML('beforeend',
-        '<button type="button" class="site-info-link" data-bs-toggle="modal" data-bs-target="#siteInfoModal">Info</button>');
+        '<button type="button" class="site-info-link" data-bs-toggle="modal" data-bs-target="#siteInfoModal">Credits</button>');
 
     var themeSwitch = document.getElementById('themeSwitch');
     themeSwitch.checked = root.getAttribute('data-theme') === 'dark';
